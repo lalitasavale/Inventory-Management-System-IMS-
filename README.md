@@ -1,48 +1,39 @@
-# Inventory-Management-System-IMS-Assignment
-This is basic inventory management project
-Here, This repository contains all the codes of Inventory Management System during ETG Internship.
+# Inventory Management System (IMS): Python + JSON
 
-## I have made an inventory management system which is working on NoSQL based database. 
+A basic **inventory management system** that uses JSON files as a simple NoSQL store. Built as an internship task at **Elite Techno Group (ETG)**.
 
-## Introduction
-In this Project I had created Inventory Management System which has the following operation-
+## What it does
 
-Add Item to My Inventory
+- **Add items** to the inventory (product ID, name, quantity, price)
+- **Sell / purchase items** for a customer, which **updates stock** automatically
+- **Generate a bill** for each purchase
+- Keep a **sales record** of every transaction
 
-Sell Item from My Inventory
+## Files
 
-A JSON file named record.json to store my Invetory.
+| File | Purpose |
+|---|---|
+| `IMS_ETG_Project1/Adding_items.ipynb` | Add new products to the inventory |
+| `IMS_ETG_Project1/Purchase_items.ipynb` | Customer purchase: check stock, generate a bill, update inventory |
+| `IMS_ETG_Project1/Project.ipynb` | Main project notebook |
+| `IMS_ETG_Project1/records.json` | Inventory data (the "database") |
+| `IMS_ETG_Project1/sale.json` | Sales records |
 
-A JSON file sales.json to store transections.
-## I have added 4 features per product
-1.Product id
+## Tech stack
 
-2.Name of Product
+Python · Jupyter Notebook · JSON (file-based NoSQL storage)
 
-3.Quantity
+## Run it
 
-4.price
-## About Project
-This is the task give me at a Internship From Elite Techno Group.
-This project contain 5 file which are follows:
+```bash
+git clone https://github.com/lalitasavale/Inventory-Management-System-IMS-.git
+cd Inventory-Management-System-IMS-/IMS_ETG_Project1
+pip install jupyter
+jupyter notebook
+```
 
-1.Adding_items.ipynb
+Open `Adding_items.ipynb` to add stock, then `Purchase_items.ipynb` to make a sale.
 
-2.Project.ipynb
+## Author
 
-3.purchase_items.ipynb
-
-4.records.json
-
-5.sale.json
-
-My project can do following operations
-
-1.Generate Bills
-
-2.Update Inventory
-
-3.Purchase for Customers
-
-## About me
-I am Lalita Sawle, a Computer Science Engineering Student. I love learning things.
+Lalita Sawle · [LinkedIn](https://www.linkedin.com/in/lalita-sawle-245791218)
